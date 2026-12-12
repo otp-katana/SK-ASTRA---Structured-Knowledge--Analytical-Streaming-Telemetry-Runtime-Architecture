@@ -1,0 +1,4 @@
+relationship 265ced52-468c-2ce2-345f-83ec2378fd49
+	fromColumn: 'public fact_edits'.wiki_code
+	toColumn: 'public dim_cografya'.wiki_code
+

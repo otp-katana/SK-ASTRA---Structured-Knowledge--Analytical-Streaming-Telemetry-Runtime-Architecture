@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: tr-TR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["public dim_cografya","public fact_edits"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'public dim_cografya'
+ref table 'public fact_edits'
+
+ref cultureInfo en-US
+

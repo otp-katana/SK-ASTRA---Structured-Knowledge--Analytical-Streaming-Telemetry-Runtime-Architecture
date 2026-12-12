@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "7d68b3b1d088d61bd309",
+  "displayName": "◈ Bot & Vandalizm",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920,
+  "pageBinding": {
+    "name": "c6be8d3613a9868067a5",
+    "type": "Default",
+    "parameters": []
+  }
+}

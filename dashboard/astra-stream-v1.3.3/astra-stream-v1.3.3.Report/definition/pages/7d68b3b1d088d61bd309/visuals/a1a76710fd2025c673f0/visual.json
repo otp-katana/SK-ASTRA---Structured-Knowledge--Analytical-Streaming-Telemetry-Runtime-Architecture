@@ -20,13 +20,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public vw_astra_bot_telemetrisi"
                     }
                   },
                   "Property": "zaman_damgasi"
                 }
               },
-              "queryRef": "public fact_edits.zaman_damgasi",
+              "queryRef": "public vw_astra_bot_telemetrisi.zaman_damgasi",
               "nativeQueryRef": "Zaman",
               "displayName": "Zaman"
             },
@@ -35,13 +35,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public vw_astra_bot_telemetrisi"
                     }
                   },
                   "Property": "wiki_code"
                 }
               },
-              "queryRef": "public fact_edits.wiki_code",
+              "queryRef": "public vw_astra_bot_telemetrisi.wiki_code",
               "nativeQueryRef": "Wiki",
               "displayName": "Wiki"
             },
@@ -50,13 +50,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public vw_astra_bot_telemetrisi"
                     }
                   },
                   "Property": "sayfa_basligi"
                 }
               },
-              "queryRef": "public fact_edits.sayfa_basligi",
+              "queryRef": "public vw_astra_bot_telemetrisi.sayfa_basligi",
               "nativeQueryRef": "Sayfa",
               "displayName": "Sayfa"
             },
@@ -65,13 +65,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public vw_astra_bot_telemetrisi"
                     }
                   },
                   "Property": "kullanici_adi"
                 }
               },
-              "queryRef": "public fact_edits.kullanici_adi",
+              "queryRef": "public vw_astra_bot_telemetrisi.kullanici_adi",
               "nativeQueryRef": "Kullanıcı",
               "displayName": "Kullanıcı"
             },
@@ -80,13 +80,13 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public vw_astra_bot_telemetrisi"
                     }
                   },
                   "Property": "islem_turu"
                 }
               },
-              "queryRef": "public fact_edits.islem_turu",
+              "queryRef": "public vw_astra_bot_telemetrisi.islem_turu",
               "nativeQueryRef": "İşlem",
               "displayName": "İşlem"
             },
@@ -97,7 +97,7 @@
                     "Column": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "public fact_edits"
+                          "Entity": "public vw_astra_bot_telemetrisi"
                         }
                       },
                       "Property": "bayt_farki"
@@ -106,7 +106,7 @@
                   "Function": 0
                 }
               },
-              "queryRef": "Sum(public fact_edits.bayt_farki)",
+              "queryRef": "Sum(public vw_astra_bot_telemetrisi.bayt_farki)",
               "nativeQueryRef": "Bayt Farkı",
               "displayName": "Bayt Farkı"
             },
@@ -115,18 +115,35 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public vw_astra_bot_telemetrisi"
                     }
                   },
                   "Property": "yorum"
                 }
               },
-              "queryRef": "public fact_edits.yorum",
+              "queryRef": "public vw_astra_bot_telemetrisi.yorum",
               "nativeQueryRef": "Yorum",
               "displayName": "Yorum"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "public vw_astra_bot_telemetrisi"
+                  }
+                },
+                "Property": "zaman_damgasi"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
     "objects": {
@@ -172,7 +189,7 @@
             "wordWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -256,7 +273,7 @@
             "wordWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -311,21 +328,17 @@
       "columnFormatting": [
         {
           "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "null"
-                    }
-                  }
-                }
-              }
-            },
             "alignment": {
               "expr": {
                 "Literal": {
-                  "Value": "'Auto'"
+                  "Value": "'Left'"
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             },
@@ -335,10 +348,17 @@
                   "Value": "true"
                 }
               }
+            },
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
           },
           "selector": {
-            "metadata": "public fact_edits.zaman_damgasi"
+            "metadata": "public vw_astra_aktivite_telemetrisi.zaman_damgasi"
           }
         },
         {
@@ -352,7 +372,7 @@
             }
           },
           "selector": {
-            "metadata": "Sum(public fact_edits.bayt_farki)"
+            "metadata": "Sum(public vw_astra_aktivite_telemetrisi.bayt_farki)"
           }
         },
         {
@@ -366,7 +386,161 @@
             }
           },
           "selector": {
-            "metadata": "public fact_edits.yorum"
+            "metadata": "public vw_astra_aktivite_telemetrisi.yorum"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.islem_turu"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.kullanici_adi"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.sayfa_basligi"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.wiki_code"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.zaman_damgasi"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.wiki_code"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.sayfa_basligi"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.kullanici_adi"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.islem_turu"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(public vw_astra_bot_telemetrisi.bayt_farki)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.yorum"
           }
         }
       ],
@@ -456,6 +630,204 @@
                 }
               }
             }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "256D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.zaman_damgasi"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "195D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.wiki_code"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "471D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.sayfa_basligi"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "233D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.kullanici_adi"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "95D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.islem_turu"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "162D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(public vw_astra_aktivite_telemetrisi.bayt_farki)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "111D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_aktivite_telemetrisi.yorum"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "256D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.zaman_damgasi"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "195D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.wiki_code"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "471D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.sayfa_basligi"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "233D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.kullanici_adi"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "95D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.islem_turu"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "162D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(public vw_astra_bot_telemetrisi.bayt_farki)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "111D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "public vw_astra_bot_telemetrisi.yorum"
           }
         }
       ]
@@ -776,7 +1148,8 @@
             "Property": "islem_turu"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "User"
       },
       {
         "name": "27b8fc3b770c22dfe9a4",
@@ -791,7 +1164,8 @@
             "Property": "kullanici_adi"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "User"
       },
       {
         "name": "3cf72659abe0f5162939",
@@ -806,7 +1180,8 @@
             "Property": "sayfa_basligi"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "User"
       },
       {
         "name": "be2316493803b1f60e9a",
@@ -826,7 +1201,8 @@
             "Function": 0
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "3578119e648157a86b52",
@@ -841,7 +1217,8 @@
             "Property": "wiki_code"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "User"
       },
       {
         "name": "d952f65dd23bcc99726c",
@@ -856,7 +1233,8 @@
             "Property": "yorum"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "howCreated": "User"
       },
       {
         "name": "4de6ef03fbebd72728c1",
@@ -871,57 +1249,111 @@
             "Property": "zaman_damgasi"
           }
         },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "351d7808828352c1b3b4",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_bot_telemetrisi"
+              }
+            },
+            "Property": "zaman_damgasi"
+          }
+        },
         "type": "Categorical"
       },
       {
-        "name": "5b5e371f737d84daaac5",
-        "ordinal": 7,
+        "name": "7b5763cbde809a4abb57",
         "field": {
-          "Measure": {
+          "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "public fact_edits"
+                "Entity": "public vw_astra_bot_telemetrisi"
               }
             },
-            "Property": "Geri_Alma_Filtre"
+            "Property": "wiki_code"
           }
         },
-        "type": "Advanced",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "p",
-              "Entity": "public fact_edits",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "Comparison": {
-                  "ComparisonKind": 0,
-                  "Left": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Source": "p"
-                        }
-                      },
-                      "Property": "Geri_Alma_Filtre"
-                    }
-                  },
-                  "Right": {
-                    "Literal": {
-                      "Value": "1L"
-                    }
-                  }
-                }
+        "type": "Categorical"
+      },
+      {
+        "name": "16b8d5abc41ea8db99eb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_bot_telemetrisi"
               }
-            }
-          ]
+            },
+            "Property": "sayfa_basligi"
+          }
         },
-        "howCreated": "User"
+        "type": "Categorical"
+      },
+      {
+        "name": "89801efe72b9c227f342",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_bot_telemetrisi"
+              }
+            },
+            "Property": "kullanici_adi"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "8aa8d8d44ed7e750adb3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_bot_telemetrisi"
+              }
+            },
+            "Property": "islem_turu"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "9b22f87f14fece4e1300",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "public vw_astra_bot_telemetrisi"
+                  }
+                },
+                "Property": "bayt_farki"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "edfea9180abd5ccfe928",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_bot_telemetrisi"
+              }
+            },
+            "Property": "yorum"
+          }
+        },
+        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"

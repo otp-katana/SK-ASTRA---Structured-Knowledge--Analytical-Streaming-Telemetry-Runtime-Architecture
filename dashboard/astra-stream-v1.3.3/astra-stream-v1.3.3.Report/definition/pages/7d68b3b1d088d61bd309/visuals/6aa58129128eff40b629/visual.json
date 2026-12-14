@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6aa58129128eff40b629",
   "position": {
-    "x": 1529.5566502463053,
-    "y": 31.921182266009851,
-    "z": 11003,
-    "height": 114.38423645320196,
-    "width": 357.78325123152706,
-    "tabOrder": 12003
+    "x": 1477.9331306990882,
+    "y": 53.981762917933132,
+    "z": 15000,
+    "height": 113.79939209726443,
+    "width": 411.42857142857144,
+    "tabOrder": 15000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -165,14 +165,14 @@
             "paddingTop": {
               "expr": {
                 "Literal": {
-                  "Value": "40L"
+                  "Value": "38L"
                 }
               }
             },
             "paddingLeft": {
               "expr": {
                 "Literal": {
-                  "Value": "32L"
+                  "Value": "2L"
                 }
               }
             }
@@ -260,5 +260,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "ff9017e101b01d447279",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_bot_delta"
+              }
+            },
+            "Property": "Delta_Kucuk_Duzenleme_Metin"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -598,6 +598,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "014e6637a44b5f0e8151",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public fact_edits"
+              }
+            },
+            "Property": "Toplam_Duzenleme"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

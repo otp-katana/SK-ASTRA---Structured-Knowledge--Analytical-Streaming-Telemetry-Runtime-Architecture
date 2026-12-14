@@ -2,3 +2,7 @@ relationship 265ced52-468c-2ce2-345f-83ec2378fd49
 	fromColumn: 'public fact_edits'.wiki_code
 	toColumn: 'public dim_cografya'.wiki_code
 
+relationship f357b79d-af72-804e-bc5f-28e893fc594d
+	fromColumn: 'public fact_edits'.islem_turu
+	toColumn: 'public dim_islem_turu'.islem_turu
+

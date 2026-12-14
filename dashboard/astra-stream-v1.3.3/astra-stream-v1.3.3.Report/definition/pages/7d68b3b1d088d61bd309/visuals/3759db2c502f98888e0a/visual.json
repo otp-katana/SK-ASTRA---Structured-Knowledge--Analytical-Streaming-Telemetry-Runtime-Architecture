@@ -4,7 +4,7 @@
   "position": {
     "x": 319.04191616766468,
     "y": 228.50299401197606,
-    "z": 3000,
+    "z": 4000,
     "height": 375.08982035928148,
     "width": 770.29940119760488,
     "tabOrder": 3000
@@ -783,6 +783,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "e6c3d9ed778ffa907f8f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public fact_edits"
+              }
+            },
+            "Property": "Bot_Duzenleme_Sayisi"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

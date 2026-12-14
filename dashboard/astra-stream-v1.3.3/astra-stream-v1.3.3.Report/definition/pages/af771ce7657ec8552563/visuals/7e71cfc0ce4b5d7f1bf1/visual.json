@@ -4,7 +4,7 @@
   "position": {
     "x": 808.57142857142867,
     "y": 30.000000000000004,
-    "z": 5000,
+    "z": 8000,
     "height": 114.28571428571429,
     "width": 281.42857142857144,
     "tabOrder": 1000
@@ -17,16 +17,21 @@
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "public fact_edits"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "public vw_astra_dakikadaki_hiz"
+                        }
+                      },
+                      "Property": "dakikadaki_hiz"
                     }
                   },
-                  "Property": "Dakikadaki_Hiz"
+                  "Function": 0
                 }
               },
-              "queryRef": "public fact_edits.Dakikadaki_Hiz",
+              "queryRef": "Sum(public vw_astra_dakikadaki_hiz.dakikadaki_hiz)",
               "nativeQueryRef": "Dakikadaki Hız",
               "displayName": "Dakikadaki Hız"
             }
@@ -37,13 +42,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Aggregation": {
                 "Expression": {
-                  "SourceRef": {
-                    "Entity": "public fact_edits"
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "public vw_astra_dakikadaki_hiz"
+                      }
+                    },
+                    "Property": "dakikadaki_hiz"
                   }
                 },
-                "Property": "Dakikadaki_Hiz"
+                "Function": 0
               }
             },
             "direction": "Descending"
@@ -265,5 +275,28 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "680e9e954d9a54f48457",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "public vw_astra_dakikadaki_hiz"
+                  }
+                },
+                "Property": "dakikadaki_hiz"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

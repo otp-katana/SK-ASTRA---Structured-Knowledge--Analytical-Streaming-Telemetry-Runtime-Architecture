@@ -5,6 +5,11 @@
   "displayOption": "FitToPage",
   "height": 1080,
   "width": 1920,
+  "pageBinding": {
+    "name": "79d94bc4cc4eb986170c",
+    "type": "Default",
+    "parameters": []
+  },
   "objects": {
     "background": [
       {

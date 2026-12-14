@@ -7,9 +7,9 @@ model Model
 		legacyRedirects
 		returnErrorValuesAsNull
 
-annotation __PBI_TimeIntelligenceEnabled = 1
+annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["public dim_cografya","public fact_edits","public vw_astra_genel_delta","public vw_astra_bot_delta","public vw_astra_veri_mimarisi_delta"]
+annotation PBI_QueryOrder = ["public dim_cografya","public fact_edits","public vw_astra_genel_delta","public vw_astra_bot_delta","public vw_astra_veri_mimarisi_delta","public dim_islem_turu","public vw_astra_kuresel_3d","public vw_astra_aktivite_telemetrisi","public vw_astra_dakikadaki_hiz","public vw_astra_bot_telemetrisi"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
@@ -18,6 +18,11 @@ ref table 'public fact_edits'
 ref table 'public vw_astra_genel_delta'
 ref table 'public vw_astra_bot_delta'
 ref table 'public vw_astra_veri_mimarisi_delta'
+ref table 'public dim_islem_turu'
+ref table 'public vw_astra_kuresel_3d'
+ref table 'public vw_astra_aktivite_telemetrisi'
+ref table 'public vw_astra_dakikadaki_hiz'
+ref table 'public vw_astra_bot_telemetrisi'
 
 ref cultureInfo en-US
 

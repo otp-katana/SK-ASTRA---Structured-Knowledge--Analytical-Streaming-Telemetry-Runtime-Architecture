@@ -4,7 +4,7 @@
   "position": {
     "x": 1112.3353293413174,
     "y": 228.50299401197606,
-    "z": 1000,
+    "z": 2000,
     "height": 375.08982035928148,
     "width": 777.48502994011983,
     "tabOrder": 4000
@@ -568,6 +568,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "a8d55bbf8b900271119c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public fact_edits"
+              }
+            },
+            "Property": "Insan_Duzenleme_Sayisi"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

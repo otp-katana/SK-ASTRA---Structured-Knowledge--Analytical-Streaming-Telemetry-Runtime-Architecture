@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "f94677b5b59977254079",
   "position": {
-    "x": 501.42857142857139,
-    "y": 31.921182266009851,
-    "z": 11001,
-    "height": 162.26600985221674,
-    "width": 590.54187192118229,
-    "tabOrder": 11001
+    "x": 414.3465045592705,
+    "y": 84.620060790273556,
+    "z": 12000,
+    "height": 161.94528875379939,
+    "width": 678.419452887538,
+    "tabOrder": 12000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -112,7 +112,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "16D"
                 }
               }
             },
@@ -172,7 +172,7 @@
             "paddingLeft": {
               "expr": {
                 "Literal": {
-                  "Value": "12L"
+                  "Value": "6L"
                 }
               }
             }
@@ -260,5 +260,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "a78efa51c92bd63d6711",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public vw_astra_veri_mimarisi_delta"
+              }
+            },
+            "Property": "Delta_Tekil_Sayfa_Metin"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -47,27 +47,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "public_fact_edits.dakikadaki_hiz": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "public fact_edits",
-			          "ConceptualProperty": "Dakikadaki_Hiz"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Dakikadaki Hız": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
-			    },
 			    "public_fact_edits.bot_orani": {
 			      "Definition": {
 			        "Binding": {
@@ -117,19 +96,7 @@ cultureInfo en-US
 			          "ConceptualProperty": "zaman_damgasi"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Zaman": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "public_fact_edits.wiki_code": {
 			      "Definition": {
@@ -138,19 +105,7 @@ cultureInfo en-US
 			          "ConceptualProperty": "wiki_code"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Wiki": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "public_fact_edits.sayfa_basligi": {
 			      "Definition": {
@@ -159,19 +114,7 @@ cultureInfo en-US
 			          "ConceptualProperty": "sayfa_basligi"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Sayfa": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "public_fact_edits.kullanici_adi": {
 			      "Definition": {
@@ -180,19 +123,7 @@ cultureInfo en-US
 			          "ConceptualProperty": "kullanici_adi"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Kullanıcı": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "public_fact_edits.islem_turu": {
 			      "Definition": {
@@ -201,19 +132,7 @@ cultureInfo en-US
 			          "ConceptualProperty": "islem_turu"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "İşlem": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "public_fact_edits.yorum": {
 			      "Definition": {
@@ -222,19 +141,7 @@ cultureInfo en-US
 			          "ConceptualProperty": "yorum"
 			        }
 			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "Yorum": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        }
-			      ]
+			      "State": "Generated"
 			    },
 			    "public_fact_edits.bot_duzenleme_sayisi": {
 			      "Definition": {
@@ -310,6 +217,258 @@ cultureInfo en-US
 			      "Terms": [
 			        {
 			          "Net Bayt Değişimi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_aktivite_telemetrisi.zaman_damgasi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_aktivite_telemetrisi",
+			          "ConceptualProperty": "zaman_damgasi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zaman": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_aktivite_telemetrisi.wiki_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_aktivite_telemetrisi",
+			          "ConceptualProperty": "wiki_code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wiki": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_aktivite_telemetrisi.sayfa_basligi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_aktivite_telemetrisi",
+			          "ConceptualProperty": "sayfa_basligi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sayfa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_aktivite_telemetrisi.kullanici_adi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_aktivite_telemetrisi",
+			          "ConceptualProperty": "kullanici_adi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kullanıcı": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_aktivite_telemetrisi.islem_turu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_aktivite_telemetrisi",
+			          "ConceptualProperty": "islem_turu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "İşlem": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_aktivite_telemetrisi.yorum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_aktivite_telemetrisi",
+			          "ConceptualProperty": "yorum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Yorum": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_bot_telemetrisi.zaman_damgasi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_bot_telemetrisi",
+			          "ConceptualProperty": "zaman_damgasi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Zaman": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_bot_telemetrisi.wiki_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_bot_telemetrisi",
+			          "ConceptualProperty": "wiki_code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Wiki": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_bot_telemetrisi.sayfa_basligi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_bot_telemetrisi",
+			          "ConceptualProperty": "sayfa_basligi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sayfa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_bot_telemetrisi.kullanici_adi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_bot_telemetrisi",
+			          "ConceptualProperty": "kullanici_adi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kullanıcı": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_bot_telemetrisi.islem_turu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_bot_telemetrisi",
+			          "ConceptualProperty": "islem_turu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "İşlem": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "public_vw_astra_bot_telemetrisi.yorum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "public vw_astra_bot_telemetrisi",
+			          "ConceptualProperty": "yorum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Yorum": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",

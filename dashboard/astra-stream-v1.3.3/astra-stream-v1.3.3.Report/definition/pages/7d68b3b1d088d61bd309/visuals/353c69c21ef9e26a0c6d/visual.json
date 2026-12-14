@@ -4,7 +4,7 @@
   "position": {
     "x": 1477.365269461078,
     "y": 31.616766467065869,
-    "z": 5000,
+    "z": 6000,
     "height": 114.97005988023953,
     "width": 412.45508982035932,
     "tabOrder": 2000
@@ -123,7 +123,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "13D"
                 }
               }
             },
@@ -265,5 +265,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6627cdfb8d280b8e99dd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "public fact_edits"
+              }
+            },
+            "Property": "Kucuk_Duzenleme_Orani"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

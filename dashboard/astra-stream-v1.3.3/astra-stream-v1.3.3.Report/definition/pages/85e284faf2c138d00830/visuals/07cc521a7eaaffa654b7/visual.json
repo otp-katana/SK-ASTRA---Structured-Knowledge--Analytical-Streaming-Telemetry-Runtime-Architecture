@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "public fact_edits"
+                      "Entity": "public dim_islem_turu"
                     }
                   },
-                  "Property": "Islem_Turu_TR"
+                  "Property": "islem_turu_tr"
                 }
               },
-              "queryRef": "public fact_edits.Islem_Turu_TR",
-              "nativeQueryRef": "Islem_Turu_TR",
+              "queryRef": "public dim_islem_turu.islem_turu_tr",
+              "nativeQueryRef": "islem_turu_tr",
               "active": true
             }
           ]
@@ -441,6 +441,102 @@
                     "Right": {
                       "Literal": {
                         "Value": "'Yeni Sayfa'"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F4E2FF'"
+                    }
+                  }
+                }
+              }
+            },
+            "fillTransparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "public dim_islem_turu"
+                          }
+                        },
+                        "Property": "islem_turu_tr"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Yeni Sayfa'"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AC65D8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fillTransparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "5D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "public dim_islem_turu"
+                          }
+                        },
+                        "Property": "islem_turu_tr"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Düzenleme'"
                       }
                     }
                   }

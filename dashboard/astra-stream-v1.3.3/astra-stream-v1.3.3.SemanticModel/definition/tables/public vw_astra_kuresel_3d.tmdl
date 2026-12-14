@@ -1,0 +1,104 @@
+table 'public vw_astra_kuresel_3d'
+	lineageTag: a6a5c3c0-db4e-42cb-8ead-7f14285eb287
+
+	column temsili_ulke
+		dataType: string
+		sourceProviderType: nvarchar(max)
+		lineageTag: c4a8061f-8b12-4c24-a6cb-9c5cbec4be3e
+		summarizeBy: none
+		sourceColumn: temsili_ulke
+
+		annotation SummarizationSetBy = Automatic
+
+	column dil_adi
+		dataType: string
+		sourceProviderType: nvarchar(max)
+		lineageTag: 67311bed-2ca8-4b99-993a-974f6c03572b
+		summarizeBy: none
+		sourceColumn: dil_adi
+
+		annotation SummarizationSetBy = Automatic
+
+	column enlem_yanyana
+		dataType: double
+		sourceProviderType: decimal
+		lineageTag: 58f72214-991a-426c-b6af-e4172e9ad3d4
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: enlem_yanyana
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boylam_yanyana
+		dataType: double
+		sourceProviderType: decimal
+		lineageTag: f90d27c9-3ea5-4ce8-b501-ba9f13cd55b5
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: boylam_yanyana
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bot_mu
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		sourceProviderType: bit
+		lineageTag: f5c531ab-1102-4784-bd44-eec1230b445d
+		summarizeBy: none
+		sourceColumn: bot_mu
+
+		annotation SummarizationSetBy = Automatic
+
+	column toplam_duzenleme
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: c0e56271-550d-4fcf-85da-a38157b2de5f
+		summarizeBy: sum
+		sourceColumn: toplam_duzenleme
+
+		annotation SummarizationSetBy = Automatic
+
+	column bot_duzenleme_sayisi
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 3a5667b3-9bb1-4536-ad8f-22057f116ec6
+		summarizeBy: sum
+		sourceColumn: bot_duzenleme_sayisi
+
+		annotation SummarizationSetBy = Automatic
+
+	column insan_duzenleme_sayisi
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: f76cb667-1f3c-4331-8107-67ee079b77b6
+		summarizeBy: sum
+		sourceColumn: insan_duzenleme_sayisi
+
+		annotation SummarizationSetBy = Automatic
+
+	column net_bayt_degisimi
+		dataType: int64
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 0085049b-7261-4766-b847-0d5d8ae17479
+		summarizeBy: sum
+		sourceColumn: net_bayt_degisimi
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'public vw_astra_kuresel_3d' = m
+		mode: directQuery
+		source =
+				let
+				    Source = PostgreSQL.Database("ep-square-shadow-bgmtw14t-pooler.c-9.eu-central-1.aws.neon.tech", "neondb"),
+				    public_vw_astra_kuresel_3d = Source{[Schema="public",Item="vw_astra_kuresel_3d"]}[Data]
+				in
+				    public_vw_astra_kuresel_3d
+

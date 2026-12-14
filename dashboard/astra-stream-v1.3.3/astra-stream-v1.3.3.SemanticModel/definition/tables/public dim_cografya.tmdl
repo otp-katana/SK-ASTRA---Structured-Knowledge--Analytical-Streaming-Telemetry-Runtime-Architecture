@@ -85,7 +85,7 @@ table 'public dim_cografya'
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	partition 'public dim_cografya' = m
-		mode: directQuery
+		mode: dual
 		source =
 				let
 				    Source = PostgreSQL.Database("ep-square-shadow-bgmtw14t-pooler.c-9.eu-central-1.aws.neon.tech", "neondb"),

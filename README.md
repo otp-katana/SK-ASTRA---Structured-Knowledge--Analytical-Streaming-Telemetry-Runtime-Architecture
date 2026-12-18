@@ -86,6 +86,9 @@ The core database schema is defined in `schema.sql`:
    ```bash
    git clone [https://github.com/otp-katana/](https://github.com/otp-katana/)<repo-name>.git
    cd <SK-ASTRA---Structured-Knowledge--Analytical-Streaming-Telemetry-Runtime-Architecture>
+
+   > [!WARNING]
+   > **Windows Long Path Warning (`.pbip`):** Because Power BI Project (`.pbip`) folders contain deeply nested definition files, a long repository name or deep directory path can trigger a path-length warning in Power BI Desktop (Windows 260-character path limit). Clone or move the repository into a short root path such as `C:\dev\sk-astra` before opening the `.pbip` file.
    ```
 
 2. **Create a virtual environment and install dependencies:**
@@ -132,7 +135,7 @@ TRUNCATE TABLE fact_edits RESTART IDENTITY;
 
 * **Power BI Service Refresh Interval:** Built-in automatic page refresh in standard Power BI Service workspaces has a 30-minute minimum interval. For faster updates during live demos, use *DirectQuery Page Refresh* in Power BI Desktop or manual/triggered refresh inside PowerPoint live embedding (*Export → PowerPoint → Embed live data*).
 * **Account Requirement:** Publishing to `app.powerbi.com` and using live embed features require a work or school Microsoft account.
-
+* **`.pbip` Path Length Warning on Windows:** Due to the nested folder structure of Power BI Project files and the long project/file name, Power BI Desktop may display a path-length warning when opening the project from a deeply nested directory. To avoid this (or prevent save/load issues), clone the repo to a short path (e.g., `C:\projects\sk-astra`) or open the folder after renaming your local copy to a shorter name.
 ---
 
 ## Author

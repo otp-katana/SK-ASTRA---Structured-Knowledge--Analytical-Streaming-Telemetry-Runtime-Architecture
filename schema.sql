@@ -1,5 +1,7 @@
--- 1. Boyut Tablosu: Dil Kodlarını Ülke ve 3D Harita Koordinatlarıyla Eşleştirme
-CREATE TABLE Dim_Cografya (
+-- ==========================================
+-- 1. Boyut Tablosu: Dil Kodları ve 3D Harita Koordinatları
+-- ==========================================
+CREATE TABLE IF NOT EXISTS dim_cografya (
     wiki_code VARCHAR(20) PRIMARY KEY,
     dil_adi VARCHAR(50),
     temsili_ulke VARCHAR(50),
@@ -9,7 +11,7 @@ CREATE TABLE Dim_Cografya (
 );
 
 -- En aktif 20 küresel Vikipedi dilinin koordinat verileri
-INSERT INTO Dim_Cografya (wiki_code, dil_adi, temsili_ulke, bolge, enlem, boylam) VALUES
+INSERT INTO dim_cografya (wiki_code, dil_adi, temsili_ulke, bolge, enlem, boylam) VALUES
 ('enwiki', 'İngilizce', 'United States', 'Kuzey Amerika', 39.828300, -98.579500),
 ('trwiki', 'Türkçe', 'Turkey', 'Avrupa / Asya', 38.963700, 35.243300),
 ('dewiki', 'Almanca', 'Germany', 'Avrupa', 51.165700, 10.451500),
@@ -29,10 +31,13 @@ INSERT INTO Dim_Cografya (wiki_code, dil_adi, temsili_ulke, bolge, enlem, boylam
 ('fawiki', 'Farsça', 'Iran', 'Orta Doğu', 32.427900, 53.688000),
 ('hewiki', 'İbranice', 'Israel', 'Orta Doğu', 31.046100, 34.851600),
 ('idwiki', 'Endonezce', 'Indonesia', 'Asya', -0.789300, 113.921300),
-('hiwiki', 'Hintçe', 'India', 'Asya', 20.593700, 78.962900);
+('hiwiki', 'Hintçe', 'India', 'Asya', 20.593700, 78.962900)
+ON CONFLICT (wiki_code) DO NOTHING;
 
+-- ==========================================
 -- 2. Olgu (Fact) Tablosu: Wikimedia Canlı Değişiklik Akışı
-CREATE TABLE Fact_Edits (
+-- ==========================================
+CREATE TABLE IF NOT EXISTS fact_edits (
     edit_id SERIAL PRIMARY KEY,
     wiki_code VARCHAR(20),
     sayfa_basligi TEXT,
@@ -40,8 +45,15 @@ CREATE TABLE Fact_Edits (
     bot_mu BOOLEAN,
     islem_turu VARCHAR(30),
     bayt_farki INT,
-    zaman_damgasi TIMESTAMP WITH TIME ZONE
+    zaman_damgasi TIMESTAMPTZ,
+    ad_alani INT,
+    kucuk_duzenleme_mi BOOLEAN,
+    geri_alma_mi BOOLEAN,
+    yorum TEXT
 );
 
-CREATE INDEX idx_fact_wiki ON Fact_Edits(wiki_code);
-CREATE INDEX idx_fact_time ON Fact_Edits(zaman_damgasi);
+-- ==========================================
+-- 3. Sorgu Performansı İndeksleri
+-- ==========================================
+CREATE INDEX IF NOT EXISTS idx_fact_wiki ON fact_edits(wiki_code);
+CREATE INDEX IF NOT EXISTS idx_fact_time ON fact_edits(zaman_damgasi);

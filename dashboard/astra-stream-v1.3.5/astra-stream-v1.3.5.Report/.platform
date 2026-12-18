@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "astra-stream-v1.3.5"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "48aab885-d456-4781-96ea-ebd16fceea6a"
+  }
+}

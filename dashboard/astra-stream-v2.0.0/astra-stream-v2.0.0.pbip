@@ -4,7 +4,7 @@
   "artifacts": [
     {
       "report": {
-        "path": "astra-stream-v1.3.5.Report"
+        "path": "astra-stream-v2.0.0.Report"
       }
     }
   ],

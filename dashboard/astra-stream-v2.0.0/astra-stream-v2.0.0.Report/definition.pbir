@@ -3,7 +3,7 @@
   "version": "4.0",
   "datasetReference": {
     "byPath": {
-      "path": "../astra-stream-v1.3.5.SemanticModel"
+      "path": "../astra-stream-v2.0.0.SemanticModel"
     }
   }
 }

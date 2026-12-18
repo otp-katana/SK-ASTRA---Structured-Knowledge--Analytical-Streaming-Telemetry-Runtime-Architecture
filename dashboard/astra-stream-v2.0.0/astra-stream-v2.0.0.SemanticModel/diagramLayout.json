@@ -10,8 +10,8 @@
       "nodes": [
         {
           "location": {
-            "x": 81,
-            "y": 219.25
+            "x": 0,
+            "y": 55.823366837571029
           },
           "nodeIndex": "public dim_cografya",
           "nodeLineageTag": "2b16eaf2-c842-4b09-8206-5a771e9c830e",
@@ -23,8 +23,8 @@
         },
         {
           "location": {
-            "x": 604.10933258740511,
-            "y": 144.78911198136083
+            "x": 498.10933258740511,
+            "y": 19.362478818931834
           },
           "nodeIndex": "public fact_edits",
           "nodeLineageTag": "33f9a33f-6950-4165-b45e-446a2b11d845",
@@ -36,8 +36,8 @@
         },
         {
           "location": {
-            "x": 66.3959607097047,
-            "y": 544.93649421444752
+            "x": 16.395960709704696,
+            "y": 340.50986105201861
           },
           "nodeIndex": "public vw_astra_genel_delta",
           "nodeLineageTag": "4bb97991-4e8e-43a6-8f6d-939476f60661",
@@ -49,8 +49,8 @@
         },
         {
           "location": {
-            "x": 383.7552358520461,
-            "y": 563.2665352532739
+            "x": 302.7552358520461,
+            "y": 389.83990209084482
           },
           "nodeIndex": "public vw_astra_bot_delta",
           "nodeLineageTag": "127b60b8-2193-4582-b379-856c08f76cdb",
@@ -62,8 +62,8 @@
         },
         {
           "location": {
-            "x": 660.75241388532572,
-            "y": 570.6899225360861
+            "x": 585.75241388532584,
+            "y": 404.26328937365707
           },
           "nodeIndex": "public vw_astra_veri_mimarisi_delta",
           "nodeLineageTag": "b3a2ec24-618c-4d1f-92b7-872184e75adb",
@@ -75,8 +75,8 @@
         },
         {
           "location": {
-            "x": 955.41111946932369,
-            "y": 53.146733675141945
+            "x": 948.41111946932369,
+            "y": 106.72010051271292
           },
           "nodeIndex": "public dim_islem_turu",
           "nodeLineageTag": "6738053e-7dd3-4dd3-b05e-4dea392a0f74",
@@ -85,6 +85,58 @@
             "width": 234
           },
           "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 866.015158759619,
+            "y": 326.46824710722376
+          },
+          "nodeIndex": "public vw_astra_aktivite_telemetrisi",
+          "nodeLineageTag": "0c16c151-39e9-4270-94e5-e64488e3c08c",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1457.015158759619,
+            "y": 236.46824710722376
+          },
+          "nodeIndex": "public vw_astra_bot_telemetrisi",
+          "nodeLineageTag": "2ce8428b-5bc2-48f2-b5d1-48e32c7a519b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1741.015158759619,
+            "y": 308.46824710722376
+          },
+          "nodeIndex": "public vw_astra_dakikadaki_hiz",
+          "nodeLineageTag": "0ef2108d-599d-4a52-a4e1-f23a0451a726",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2025.015158759619,
+            "y": 212.46824710722376
+          },
+          "nodeIndex": "public vw_astra_kuresel_3d",
+          "nodeLineageTag": "a6a5c3c0-db4e-42cb-8ead-7f14285eb287",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",
